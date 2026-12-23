@@ -2,1345 +2,586 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#05030a">
-<meta name="description" content="متجر لوكا ستور (LOKA STORE) لشحن شدات ببجي موبايل QR والكورية وجواهر فري فاير وباقات الإيفو والترقية بأسعار واضحة وطلب مباشر عبر واتساب.">
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="لـوكـا ستـور | LOKA STORE — شحن ببجي وفري فاير">
-<meta property="og:description" content="عروض شحن ببجي QR والكورية وفري فاير أكونت وID وباقات الإيفو والترقية عبر لوكا ستور.">
-<meta property="og:type" content="website">
-<title>لـوكـا ستـور | LOKA STORE — المتجر الفاخر</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#fff2f6">
+<title>يوسف وسيلا | 2027</title>
 <style>
-:root {
-  --bg: #05030c;
-  --surface: #10091c;
-  --surface-2: #180d29;
-  --pink: #ff2d9b;
-  --pink-soft: #ff5ec0;
-  --violet: #9b3dff;
-  --cyan: #22e5ff;
-  --gold: #f5d76e;
-  --gold-soft: #fff0b8;
-  --white: #ffffff;
-  --muted: #c2b3d1;
-  --muted-2: #8e7d9e;
-  --stroke: rgba(255, 45, 155, 0.22);
-  --stroke-gold: rgba(245, 215, 110, 0.35);
-  --glow-pink: 0 0 45px rgba(255, 45, 155, 0.24);
-  --shadow: 0 25px 65px rgba(0, 0, 0, 0.65);
-}
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
 
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+:root{
+  --pink:#e8a1bc;
+  --deep:#b14e74;
+  --wine:#432333;
+  --muted:#80606e;
+  --paper:rgba(255,252,254,.94);
+  --line:#f2d4e0;
+  --gold:#e4c082;
 }
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;width:100%;min-height:100svh;overflow-x:hidden;font-family:'Cairo',system-ui,sans-serif;color:var(--wine);background:#fff4f8}
 
-html, body {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: hidden;
-  background: var(--bg);
-  color: var(--white);
-  font-family: 'Cairo', Tahoma, sans-serif;
-  line-height: 1.6;
-  min-height: 100vh;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 90px;
-}
-
-body {
-  background-image:
-    radial-gradient(ellipse 85% 55% at 50% -15%, rgba(155, 61, 255, 0.24), transparent 65%),
-    radial-gradient(ellipse 55% 45% at 95% 25%, rgba(255, 45, 155, 0.14), transparent 60%),
-    radial-gradient(ellipse 55% 40% at 5% 80%, rgba(34, 229, 255, 0.08), transparent 60%);
-  position: relative;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0.22;
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 40px 40px;
-}
-
-a, button {
-  color: inherit;
-  text-decoration: none;
-  font-family: inherit;
-  cursor: pointer;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-.container {
-  position: relative;
-  z-index: 1;
-  width: 92%;
-  max-width: 1200px;
-  margin-inline: auto;
-}
-
-.topline {
-  height: 3px;
-  background: linear-gradient(90deg, transparent, var(--cyan), var(--pink), var(--gold), var(--violet), transparent);
-}
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(5, 3, 12, 0.88);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--stroke);
-  width: 100%;
-}
-
-.nav {
-  min-height: 75px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 8px 0;
-}
-
-.logo {
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0;
-}
-
-.logo-main {
-  font-family: 'Playfair Display', 'Cairo', serif;
-  font-weight: 900;
-  font-size: 24px;
-  line-height: 1;
-  background: linear-gradient(135deg, var(--gold-soft), var(--pink), var(--violet));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.logo-sub {
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  color: var(--muted);
-  text-transform: uppercase;
-  margin-top: 2px;
-}
-
-.navlinks {
-  display: none;
-  align-items: center;
-  gap: 6px;
-}
-
-@media (min-width: 768px) {
-  .navlinks {
-    display: flex;
-  }
-}
-
-.navlinks a {
-  font-size: 12px;
-  font-weight: 700;
-  color: #efe2f7;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 45, 155, 0.2);
-  transition: all 0.2s ease;
-}
-
-.navlinks a:hover {
-  background: rgba(255, 45, 155, 0.25);
-  border-color: var(--pink-soft);
-}
-
-.nav-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 8px 16px;
-  border-radius: 999px;
-  background: linear-gradient(135deg, var(--pink), var(--violet));
-  font-size: 12px;
-  font-weight: 800;
-  color: #fff;
-  box-shadow: 0 4px 15px rgba(255, 45, 155, 0.3);
-  flex-shrink: 0;
-  transition: all 0.2s ease;
-}
-
-.nav-cta:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.1);
-  box-shadow: 0 6px 20px rgba(255, 45, 155, 0.45);
-}
-
-.hero {
-  padding: 30px 0 15px;
-}
-
-.hero-shell {
-  position: relative;
-  overflow: hidden;
-  border-radius: 24px;
-  border: 1px solid rgba(255, 45, 155, 0.3);
+/* خلفية ناعمة مع بتلات */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;
   background:
-    radial-gradient(circle at 10% 15%, rgba(255, 45, 155, 0.18), transparent 40%),
-    radial-gradient(circle at 90% 85%, rgba(155, 61, 255, 0.22), transparent 40%),
-    linear-gradient(145deg, #160a24 0%, #07030d 100%);
+    radial-gradient(circle at 15% 12%,#ffd8e7 0%,transparent 38%),
+    radial-gradient(circle at 85% 20%,#fae1d5 0%,transparent 36%),
+    linear-gradient(180deg,#fff7fa 0%,#fcebf2 55%,#fff9fb 100%);
+}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.petal{position:absolute;top:-10%;color:rgba(216,120,158,.32);animation:fall linear infinite}
+@keyframes fall{
+  0%{transform:translateY(-8vh) translateX(0) rotate(0);opacity:0}
+  15%{opacity:.85}85%{opacity:.75}
+  100%{transform:translateY(112vh) translateX(35px) rotate(240deg);opacity:0}
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
-  padding: 28px 20px;
+/* الصفحات المستقلة */
+.page{
+  display:none;min-height:100svh;width:100%;
+  flex-direction:column;align-items:center;justify-content:center;
+  padding:28px 16px 88px;position:relative;z-index:1;
+  animation:fadeIn .45s ease;
 }
+.page.active{display:flex}
+@keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 
-@media (min-width: 820px) {
-  .hero-grid {
-    grid-template-columns: 1.1fr 0.9fr;
-    gap: 30px;
-    padding: 36px 30px;
-  }
+.container{width:min(540px,100%);margin:auto;text-align:center}
+
+/* صفحة 1: شريط البحث */
+.search-box{
+  background:#fff;border:1px solid #f0d7e1;border-radius:999px;
+  padding:14px 20px;display:flex;align-items:center;gap:12px;
+  box-shadow:0 14px 36px rgba(177,78,116,.12);margin-bottom:22px;
 }
+.search-icon{color:var(--deep);font-size:20px;flex-shrink:0}
+.search-text{font-size:17px;font-weight:700;color:var(--wine);min-height:28px;text-align:right;flex:1}
+.cursor{display:inline-block;width:2px;height:20px;background:var(--deep);vertical-align:middle;margin-right:2px;animation:blink .8s infinite}
+@keyframes blink{50%{opacity:0}}
 
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: rgba(245, 215, 110, 0.07);
-  border: 1px solid rgba(245, 215, 110, 0.25);
-  color: var(--gold);
-  font-size: 11.5px;
-  font-weight: 800;
-  margin-bottom: 12px;
+.found-btn{
+  border:0;border-radius:999px;padding:13px 34px;font-size:17px;font-weight:700;
+  color:#fff;background:linear-gradient(135deg,#e998b7,#b14e74);
+  box-shadow:0 10px 26px rgba(177,78,116,.3);cursor:pointer;
+  opacity:0;transform:scale(.92);pointer-events:none;transition:.4s ease;
 }
+.found-btn.show{opacity:1;transform:scale(1);pointer-events:auto}
 
-.dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--pink);
-  box-shadow: 0 0 10px var(--pink);
-  animation: pulse 2s infinite;
-}
+/* صفحة 2: شاشة الترحيب */
+.eyebrow-ruqaa{font-family:'Aref Ruqaa',serif;font-size:clamp(38px,11vw,58px);color:var(--deep);margin:10px 0;line-height:1.4}
+.sparkles{color:var(--pink);font-size:22px;letter-spacing:10px;margin-bottom:8px}
 
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(1.3); }
-}
-
-.hero h1 {
-  font-size: clamp(28px, 5vw, 44px);
-  line-height: 1.25;
-  font-weight: 900;
-  margin-bottom: 12px;
-}
-
-.hero h1 span {
-  background: linear-gradient(135deg, var(--gold-soft), var(--pink), var(--cyan));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.hero p {
-  color: var(--muted);
-  font-size: 14px;
-  max-width: 480px;
-  margin-bottom: 20px;
-}
-
-.hero-actions {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 22px;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 11px 20px;
-  border-radius: 14px;
-  font-weight: 800;
-  font-size: 13px;
-  transition: all 0.2s ease;
-}
-
-.btn-primary {
-  background: linear-gradient(135deg, var(--pink), #9d2bff);
-  box-shadow: 0 6px 20px rgba(255, 45, 155, 0.3);
-}
-
-.btn-primary:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.08);
-}
-
-.btn-ghost {
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background: rgba(255, 255, 255, 0.03);
-}
-
-.btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: var(--gold);
-  transform: translateY(-2px);
-}
-
-.trust {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-}
-
-.trust-item {
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(255, 255, 255, 0.02);
-  border-radius: 12px;
-  padding: 10px 6px;
-  text-align: center;
-  font-size: 11px;
-  color: var(--muted);
-  font-weight: 700;
-}
-
-.trust-item strong {
-  display: block;
-  color: var(--gold);
-  font-size: 13px;
-}
-
-.hero-art {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-art-box {
-  position: relative;
-  width: 100%;
-  border-radius: 20px;
-  padding: 8px;
-  background: linear-gradient(135deg, rgba(255, 45, 155, 0.4), rgba(34, 229, 255, 0.2), rgba(245, 215, 110, 0.35));
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
-}
-
-.hero-banner-img {
-  width: 100%;
-  max-height: 280px;
-  object-fit: cover;
-  border-radius: 14px;
-}
-
-@media (min-width: 820px) {
-  .hero-banner-img {
-    max-height: 380px;
-  }
-}
-
-.hero-live-tag {
-  position: absolute;
-  bottom: 14px;
-  right: 14px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: rgba(8, 5, 16, 0.9);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(245, 215, 110, 0.4);
-  color: var(--gold-soft);
-  font-size: 11px;
-  font-weight: 800;
-}
-
-.game-zone {
-  padding: 40px 0 10px;
-}
-
-.zone-banner {
-  border-radius: 20px;
-  padding: 22px 18px;
-  margin-bottom: 20px;
-  border: 1px solid var(--stroke);
-  background: linear-gradient(135deg, rgba(22, 11, 38, 0.9), rgba(10, 5, 16, 0.95));
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-@media (min-width: 768px) {
-  .zone-banner {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    padding: 24px 26px;
-  }
-}
-
-.zone-banner.ff-zone {
-  border-color: rgba(245, 215, 110, 0.25);
-  background: linear-gradient(135deg, rgba(30, 11, 33, 0.9), rgba(11, 4, 15, 0.95));
-}
-
-.kicker {
-  color: var(--pink-soft);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-bottom: 2px;
-}
-
-.zone-banner h2 {
-  font-size: clamp(22px, 3.5vw, 30px);
-  font-weight: 900;
-}
-
-.zone-banner h2 span {
-  color: var(--gold);
-}
-
-.zone-banner p {
-  color: var(--muted);
-  font-size: 12.5px;
-  margin-top: 2px;
-}
-
-.sub-tabs {
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-
-.tab-btn {
-  padding: 6px 12px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(255, 255, 255, 0.03);
-  color: var(--muted);
-  font-size: 11.5px;
-  font-weight: 700;
-  transition: all 0.2s ease;
-}
-
-.tab-btn:hover,
-.tab-btn.active {
-  color: #fff;
-  background: linear-gradient(135deg, var(--pink), var(--violet));
-  border-color: transparent;
-}
-
-.sub-group {
-  margin-bottom: 28px;
-}
-
-.sub-group[hidden] {
-  display: none;
-}
-
-.sub-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 12px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-.sub-head h3 {
-  font-size: 17px;
-  font-weight: 900;
-}
-
-.sub-head span {
-  font-size: 11px;
-  color: var(--muted-2);
-  font-weight: 700;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 14px;
-}
-
-.product {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  border-radius: 16px;
-  padding: 18px;
-  background: linear-gradient(160deg, rgba(26, 14, 43, 0.9), rgba(12, 7, 18, 0.95));
-  border: 1px solid var(--stroke);
-  transition: all 0.2s ease;
-}
-
-.product:hover {
-  transform: translateY(-4px);
-  border-color: rgba(255, 45, 155, 0.45);
-}
-
-.product-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 6px;
-}
-
-.product-name {
-  font-size: 15px;
-  font-weight: 800;
-  line-height: 1.35;
-}
-
-.pill {
-  font-size: 10px;
-  font-weight: 800;
-  color: var(--gold-soft);
-  background: rgba(245, 215, 110, 0.1);
-  border: 1px solid rgba(245, 215, 110, 0.25);
-  border-radius: 999px;
-  padding: 2px 9px;
-  white-space: nowrap;
-}
-
-.product-note {
-  font-size: 11.5px;
-  color: var(--muted-2);
-  margin-bottom: 14px;
-}
-
-.price-row {
-  display: flex;
-  align-items: baseline;
-  gap: 6px;
-  margin-bottom: 12px;
-  padding: 8px 12px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.04);
-}
-
-.price {
-  font-size: 24px;
-  font-weight: 900;
-  color: var(--gold);
-  line-height: 1;
-}
-
-.currency {
-  font-size: 11.5px;
-  color: var(--muted);
-  font-weight: 700;
-}
-
-.buy {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 6px;
-  width: 100%;
-  padding: 10px 14px;
-  border-radius: 10px;
-  background: linear-gradient(115deg, var(--pink), #8d2bfa);
-  font-size: 12.5px;
-  font-weight: 800;
-  transition: all 0.2s ease;
-}
-
-.buy:hover {
-  filter: brightness(1.1);
-  transform: translateY(-2px);
-}
-
-.how {
-  padding: 36px 0 10px;
-}
-
-.how-head {
-  margin-bottom: 16px;
-}
-
-.how-head h2 {
-  font-size: clamp(20px, 3vw, 26px);
-  font-weight: 900;
-}
-
-.how-head h2 span {
-  color: var(--gold);
-}
-
-.how-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 14px;
-}
-
-.how-card {
-  background: linear-gradient(150deg, rgba(20, 10, 32, 0.9), rgba(11, 6, 17, 0.95));
-  border: 1px solid var(--stroke);
-  border-radius: 16px;
-  padding: 20px 16px;
-  text-align: center;
-}
-
-.how-num {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--pink), var(--violet));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 900;
-  font-size: 14px;
-  margin: 0 auto 10px;
-}
-
-.how-card h3 {
-  font-size: 14px;
-  font-weight: 800;
-  margin-bottom: 4px;
-}
-
-.how-card p {
-  font-size: 11.5px;
-  color: var(--muted);
-}
-
-.contact {
-  margin: 40px auto 28px;
-  border: 1px solid rgba(255, 45, 155, 0.3);
-  border-radius: 24px;
-  padding: 34px 20px;
+/* صفحة 3: الهيرو 2027 */
+#page-hero{
+  color:#fff;
   background:
-    radial-gradient(ellipse at 50% 0%, rgba(155, 61, 255, 0.2), transparent 60%),
-    linear-gradient(180deg, #130a20, #07030c);
-  text-align: center;
+    radial-gradient(circle at 50% 25%,rgba(255,198,220,.28),transparent 48%),
+    radial-gradient(circle at 20% 80%,rgba(228,192,130,.22),transparent 40%),
+    linear-gradient(155deg,#351a2a 0%,#66334c 55%,#26131f 100%);
+}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,235,243,.22);
+  backdrop-filter:blur(10px);border-radius:30px;padding:38px 22px;
+  box-shadow:0 24px 60px rgba(18,6,14,.45);
+}
+.year{font:700 clamp(72px,20vw,120px) 'Playfair Display',serif;line-height:1;background:linear-gradient(180deg,#fff6ea,#e4c082);-webkit-background-clip:text;color:transparent;margin:6px 0}
+.names{font-family:'Aref Ruqaa',serif;font-size:clamp(40px,11vw,62px);color:#fff2f7;margin:6px 0 12px}
+.hero-card p{color:#ffeef5;line-height:1.95;font-size:15px;margin:0 auto 24px;max-width:380px}
+
+/* الأزرار العامة */
+.btn{
+  border:0;border-radius:999px;padding:12px 30px;font-family:inherit;font-size:15.5px;font-weight:700;
+  color:#fff;background:linear-gradient(135deg,#e48fae,#b14e74);
+  box-shadow:0 10px 24px rgba(177,78,116,.24);cursor:pointer;transition:.2s;
+}
+.btn:active{transform:scale(.96)}
+.btn-gold{background:linear-gradient(135deg,#ffe9f1,#e7c58a);color:#481f32}
+.btn-outline{background:#fff;color:var(--deep);border:1.5px solid var(--line);box-shadow:none}
+.nav-row{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+
+/* العناوين والكروت */
+.kicker{color:var(--deep);font:600 11.5px 'Playfair Display',serif;letter-spacing:3px}
+.title{font-family:'Aref Ruqaa',serif;font-size:clamp(30px,8vw,40px);margin:4px 0 8px;color:var(--wine)}
+.sub{color:var(--muted);font-size:14px;line-height:1.85;margin:0 auto 18px;max-width:420px}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:24px;
+  padding:20px;box-shadow:0 14px 36px rgba(154,84,114,.1);text-align:right;
 }
 
-.contact h2 {
-  font-size: clamp(22px, 3.5vw, 30px);
-  font-weight: 900;
-  margin-bottom: 8px;
+/* العداد */
+.countdown{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;direction:ltr}
+.unit{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 8px;text-align:center}
+.unit strong{display:block;color:var(--deep);font:700 32px 'Playfair Display',serif;line-height:1.2}
+.unit span{font-size:13px;color:var(--muted);font-weight:600}
+
+/* الوعود */
+.promises{display:grid;gap:11px}
+.promise{background:#fff;border:1px solid var(--line);border-right:4px solid var(--pink);border-radius:16px;padding:14px 16px;text-align:right}
+.promise b{color:var(--deep);display:block;margin-bottom:3px;font-size:15px}
+.promise p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.75}
+
+/* الشات */
+.chat{display:flex;flex-direction:column;gap:10px}
+.bubble{max-width:80%;padding:10px 14px;border-radius:18px;font-size:14px;line-height:1.6}
+.bubble.youssef{align-self:flex-start;background:#f7e2ec;border-bottom-right-radius:5px}
+.bubble.sila{align-self:flex-end;background:#eaf4ee;border-bottom-left-radius:5px}
+.bubble small{display:block;font-size:11px;color:#8a6f7c;margin-top:3px}
+
+/* صناديق الهدايا */
+.gifts{display:grid;gap:12px}
+.gift{
+  background:#fff;border:1.5px dashed #e5b2c6;border-radius:20px;padding:22px 16px;
+  text-align:center;cursor:pointer;transition:.3s ease;position:relative;overflow:hidden;
+}
+.gift .gift-icon{
+  width:52px;height:52px;border-radius:50%;margin:0 auto;
+  background:linear-gradient(135deg,#ffe2ec,#f5bfd4);
+  display:flex;align-items:center;justify-content:center;font-size:24px;
+  box-shadow:0 8px 18px rgba(177,78,116,.18);
+}
+.gift .gift-label{font-size:13px;color:var(--muted);margin-top:8px;font-weight:600}
+.gift .gift-msg{display:none;font-size:15px;line-height:1.9;color:var(--wine);font-weight:600}
+.gift.open{border-style:solid;border-color:var(--pink);background:linear-gradient(180deg,#fff,#fff4f8);cursor:default}
+.gift.open .gift-icon,.gift.open .gift-label{display:none}
+.gift.open .gift-msg{display:block;animation:fadeIn .4s ease}
+
+/* الصور */
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.photo{background:#fff;border:1px solid var(--line);padding:8px;border-radius:18px;margin:0;box-shadow:0 8px 20px rgba(136,72,100,.1)}
+.photo img{width:100%;height:175px;object-fit:cover;border-radius:12px;display:block}
+.photo figcaption{text-align:center;font-family:'Aref Ruqaa',serif;font-size:18px;padding:5px 2px 1px;color:var(--deep)}
+
+.pick{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  border:1.5px dashed #d89cb4;background:rgba(255,255,255,.85);
+  border-radius:16px;padding:13px;color:var(--deep);font-weight:700;font-size:14px;cursor:pointer;
+}
+.pick input{display:none}
+
+/* الفيديوهات - تصميم نظيف + مشغل منبثق */
+.video-grid{display:grid;gap:14px;margin-bottom:14px}
+.video-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;
+  box-shadow:0 10px 24px rgba(136,72,100,.1);text-align:center;
+}
+.video-preview{
+  position:relative;border-radius:14px;overflow:hidden;
+  background:linear-gradient(145deg,#3e2030,#703953);
+  aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  cursor:pointer;color:#fff;
+}
+.video-preview video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.play-overlay{
+  position:relative;z-index:2;width:58px;height:58px;border-radius:50%;
+  background:rgba(255,255,255,.92);color:var(--deep);
+  display:flex;align-items:center;justify-content:center;font-size:22px;padding-right:4px;
+  box-shadow:0 10px 24px rgba(0,0,0,.3);transition:.2s;
+}
+.video-preview:active .play-overlay{transform:scale(.92)}
+.video-card p{font-family:'Aref Ruqaa',serif;font-size:21px;color:var(--deep);margin:10px 0 4px}
+.video-status{font-size:12px;color:var(--muted)}
+
+/* مشغل الفيديو المنبثق (Lightbox) */
+.modal{
+  display:none;position:fixed;inset:0;z-index:100;
+  background:rgba(22,10,18,.92);backdrop-filter:blur(6px);
+  align-items:center;justify-content:center;padding:16px;flex-direction:column;gap:14px;
+}
+.modal.open{display:flex}
+.modal video{width:min(640px,100%);max-height:75svh;border-radius:16px;background:#000}
+.modal-close{
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:9px 24px;font-family:inherit;font-size:14px;cursor:pointer;
 }
 
-.contact h2 span {
-  color: var(--gold);
-}
+/* الرسالة الأخيرة */
+.letter{font-size:15.5px;line-height:2.25;white-space:pre-line;color:var(--wine)}
+.signature{text-align:left;font-family:'Aref Ruqaa',serif;font-size:28px;color:var(--deep);margin-top:14px}
 
-.contact p {
-  color: var(--muted);
-  font-size: 13px;
-  max-width: 440px;
-  margin: 0 auto 20px;
+/* شريط التنقل السفلي + زر الموسيقى بعيد عن النص */
+.bottom-bar{
+  position:fixed;bottom:14px;left:14px;right:14px;z-index:40;
+  display:flex;align-items:center;justify-content:space-between;pointer-events:none;
 }
-
-.contacts {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
+.sound-btn{
+  pointer-events:auto;width:44px;height:44px;border-radius:50%;
+  border:1px solid #ecc6d6;background:rgba(255,250,253,.92);
+  color:var(--deep);box-shadow:0 6px 18px rgba(130,58,88,.18);
+  font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;
 }
-
-.contacts a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 20px;
-  border-radius: 12px;
-  border: 1px solid rgba(37, 211, 102, 0.35);
-  background: rgba(14, 34, 25, 0.7);
-  font-weight: 800;
-  font-size: 13px;
-  transition: all 0.2s ease;
-}
-
-.contacts a:hover {
-  background: rgba(37, 211, 102, 0.18);
-  border-color: #25d366;
-  transform: translateY(-2px);
-}
-
-footer {
-  border-top: 1px solid var(--stroke);
-  padding: 24px 0 32px;
-  text-align: center;
-}
-
-.footer-inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
-.footer-logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 20px;
-  font-weight: 900;
-  background: linear-gradient(135deg, var(--gold), var(--pink));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.footer-links {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-.footer-links a {
-  font-size: 12px;
-  color: var(--muted);
-  font-weight: 700;
-}
-
-.footer-text {
-  color: var(--muted-2);
-  font-size: 11px;
-}
-
-.mobilebar {
-  display: none;
-  position: fixed;
-  bottom: 0;
-  right: 0;
-  left: 0;
-  z-index: 90;
-  justify-content: space-around;
-  padding: 8px 4px calc(8px + constant(safe-area-inset-bottom));
-  padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
-  background: rgba(8, 4, 15, 0.94);
-  backdrop-filter: blur(16px);
-  border-top: 1px solid var(--stroke);
-}
-
-.mobilebar a {
-  font-size: 10.5px;
-  font-weight: 800;
-  color: var(--muted);
-  text-align: center;
-  padding: 2px 8px;
-}
-
-.mobilebar span {
-  display: block;
-  font-size: 16px;
-  line-height: 1.1;
-  margin-bottom: 2px;
-}
-
-@media (max-width: 767px) {
-  .mobilebar {
-    display: flex;
-  }
-  footer {
-    padding-bottom: 84px;
-  }
+.page-dots{
+  pointer-events:auto;background:rgba(255,250,253,.88);border:1px solid #edd2de;
+  border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;color:var(--deep);
+  box-shadow:0 6px 18px rgba(130,58,88,.1);
 }
 </style>
 </head>
 <body>
-<div class="topline"></div>
 
-<header>
-  <div class="container nav">
-    <a class="logo" href="#">
-      <span class="logo-main">LOKA</span>
-      <span class="logo-sub">STORE · PREMIUM</span>
-    </a>
-    <nav class="navlinks" aria-label="الأقسام الرئيسية">
-      <a href="#pubg-section">🎮 قسم ببجي</a>
-      <a href="#ff-section">🔥 قسم فري فاير</a>
-    </nav>
-    <a class="nav-cta" href="#contact">اطلب الآن</a>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<audio id="bgMusic" loop preload="metadata">
+  <source src="ssstik.io_1798043637683.mp3" type="audio/mpeg">
+</audio>
+
+<!-- الصفحة 1: شريط البحث -->
+<section id="page-search" class="page active">
+  <div class="container">
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <div class="search-text"><span id="typed"></span><span class="cursor"></span></div>
+    </div>
+    <button id="foundBtn" class="found-btn" onclick="goTo(1)">لقيناها 💗</button>
   </div>
-</header>
+</section>
 
-<main>
-  <section class="hero container">
-    <div class="hero-shell">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow"><i class="dot"></i> متجر شحن الألعاب الفاخر</div>
-          <h1>اللعب أحلى مع<br><span>لـوكـا ستـور</span></h1>
-          <p>اختر القسم المناسب لك بين ببجي وفري فاير، وحدد باقتك، واضغط اطلب عبر واتساب لإرسال تفاصيل طلبك مباشرة.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#pubg-section">🎮 قسم ببجي</a>
-            <a class="btn btn-ghost" href="#ff-section">🔥 قسم فري فاير</a>
-          </div>
-          <div class="trust">
-            <div class="trust-item"><strong>⚡ سريع</strong>تواصل مباشر</div>
-            <div class="trust-item"><strong>💬 واتساب</strong>طلب سهل</div>
-            <div class="trust-item"><strong>💎 عروض</strong>باقات متنوعة</div>
-          </div>
-        </div>
-        <div class="hero-art">
-          <div class="hero-art-box">
-            <img class="hero-banner-img" src="1795782633229.jpg" alt="مقدمة لوكا ستور">
-            <div class="hero-live-tag">🔥 عروض شحن فورية</div>
-          </div>
-        </div>
-      </div>
+<!-- الصفحة 2: الترحيب -->
+<section id="page-welcome" class="page">
+  <div class="container">
+    <div class="sparkles">✦ ♡ ✦</div>
+    <h1 class="eyebrow-ruqaa">هيا سيلا نن عيوني</h1>
+    <p class="sub">عملتلك مكان صغير فيه تفاصيلنا عشان تبدأي بيه سنة 2027.</p>
+    <div class="nav-row">
+      <button class="btn" onclick="goTo(2)">كمّلي يا سيلا ♡</button>
     </div>
-  </section>
-
-  <section id="pubg-section" class="game-zone container">
-    <div class="zone-banner">
-      <div>
-        <div class="kicker">PUBG MOBILE ZONE</div>
-        <h2>قسم <span>ببجي</span></h2>
-        <p>يضم باقات شحن شدات ببجي QR وببجي الكورية.</p>
-      </div>
-      <div class="sub-tabs" data-zone="pubg">
-        <button type="button" class="tab-btn active" data-filter="all">الكل</button>
-        <button type="button" class="tab-btn" data-filter="pubg-qr">PUBG QR</button>
-        <button type="button" class="tab-btn" data-filter="pubg-kr">ببجي الكورية</button>
-      </div>
-    </div>
-
-    <div class="sub-group" data-category="pubg-qr">
-      <div class="sub-head">
-        <h3>شحن ببجي QR</h3>
-        <span>9 باقات</span>
-      </div>
-      <div class="grid">
-        <div class="product" data-pkg="60 شدة QR" data-price="45">
-          <div>
-            <div class="product-top"><div class="product-name">60 شدة QR</div><span class="pill">QR</span></div>
-            <div class="product-note">شحن سريع ومباشر</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">45</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="120 شدة QR" data-price="90">
-          <div>
-            <div class="product-top"><div class="product-name">120 شدة QR</div><span class="pill">QR</span></div>
-            <div class="product-note">شحن سريع ومباشر</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">90</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="180 شدة QR" data-price="135">
-          <div>
-            <div class="product-top"><div class="product-name">180 شدة QR</div><span class="pill">QR</span></div>
-            <div class="product-note">شحن سريع ومباشر</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">135</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="325 شدة QR" data-price="235">
-          <div>
-            <div class="product-top"><div class="product-name">325 شدة QR</div><span class="pill">الأكثر طلباً</span></div>
-            <div class="product-note">مناسبة لرويال باس</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">235</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="385 شدة QR" data-price="280">
-          <div>
-            <div class="product-top"><div class="product-name">385 شدة QR</div><span class="pill">QR</span></div>
-            <div class="product-note">شحن سريع ومباشر</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">280</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="660 شدة QR" data-price="455">
-          <div>
-            <div class="product-top"><div class="product-name">660 شدة QR</div><span class="pill">مميز</span></div>
-            <div class="product-note">باقة متوسطة مميزة</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">455</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="720 شدة QR" data-price="500">
-          <div>
-            <div class="product-top"><div class="product-name">720 شدة QR</div><span class="pill">QR</span></div>
-            <div class="product-note">شحن سريع ومباشر</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">500</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="1800 شدة QR" data-price="1150">
-          <div>
-            <div class="product-top"><div class="product-name">1800 شدة QR</div><span class="pill">كبير</span></div>
-            <div class="product-note">باقة كبيرة للهواة</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">1150</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="3850 شدة QR" data-price="2275">
-          <div>
-            <div class="product-top"><div class="product-name">3850 شدة QR</div><span class="pill">VIP</span></div>
-            <div class="product-note">أعلى باقة متوفرة</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">2275</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="sub-group" data-category="pubg-kr">
-      <div class="sub-head">
-        <h3>ببجي الكورية</h3>
-        <span>6 باقات</span>
-      </div>
-      <div class="grid">
-        <div class="product" data-pkg="60 شدة كورية" data-price="50">
-          <div>
-            <div class="product-top"><div class="product-name">60 شدة كورية</div><span class="pill">كورية</span></div>
-            <div class="product-note">حساب ببجي الكورية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">50</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="120 شدة كورية" data-price="100">
-          <div>
-            <div class="product-top"><div class="product-name">120 شدة كورية</div><span class="pill">كورية</span></div>
-            <div class="product-note">حساب ببجي الكورية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">100</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="190 شدة كورية" data-price="150">
-          <div>
-            <div class="product-top"><div class="product-name">190 شدة كورية</div><span class="pill">كورية</span></div>
-            <div class="product-note">حساب ببجي الكورية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">150</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="380 شدة كورية" data-price="290">
-          <div>
-            <div class="product-top"><div class="product-name">380 شدة كورية</div><span class="pill">مميز</span></div>
-            <div class="product-note">حساب ببجي الكورية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">290</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="760 شدة كورية" data-price="570">
-          <div>
-            <div class="product-top"><div class="product-name">760 شدة كورية</div><span class="pill">كبير</span></div>
-            <div class="product-note">حساب ببجي الكورية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">570</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="1520 شدة كورية" data-price="1140">
-          <div>
-            <div class="product-top"><div class="product-name">1520 شدة كورية</div><span class="pill">VIP</span></div>
-            <div class="product-note">باقة كورية كبيرة</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">1140</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="ff-section" class="game-zone container">
-    <div class="zone-banner ff-zone">
-      <div>
-        <div class="kicker">FREE FIRE ZONE</div>
-        <h2>قسم <span>فري فاير</span></h2>
-        <p>يضم شحن أكونت، باقات الإيفو، باقات الترقية، وشحن ID.</p>
-      </div>
-      <div class="sub-tabs" data-zone="ff">
-        <button type="button" class="tab-btn active" data-filter="all">الكل</button>
-        <button type="button" class="tab-btn" data-filter="ff-account">شحن أكونت</button>
-        <button type="button" class="tab-btn" data-filter="ff-evo">الإيفو</button>
-        <button type="button" class="tab-btn" data-filter="ff-levels">الترقية</button>
-        <button type="button" class="tab-btn" data-filter="ff-id">شحن ID</button>
-      </div>
-    </div>
-
-    <div class="sub-group" data-category="ff-account">
-      <div class="sub-head">
-        <h3>فري فاير — شحن أكونت</h3>
-        <span>6 باقات</span>
-      </div>
-      <div class="grid">
-        <div class="product" data-pkg="100 جوهرة أكونت" data-price="50">
-          <div>
-            <div class="product-top"><div class="product-name">100 جوهرة أكونت</div><span class="pill">أكونت</span></div>
-            <div class="product-note">شحن عبر الحساب</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">50</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="310 جوهرة أكونت" data-price="150">
-          <div>
-            <div class="product-top"><div class="product-name">310 جوهرة أكونت</div><span class="pill">الأكثر طلباً</span></div>
-            <div class="product-note">شحن عبر الحساب</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">150</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="520 جوهرة أكونت" data-price="240">
-          <div>
-            <div class="product-top"><div class="product-name">520 جوهرة أكونت</div><span class="pill">مميز</span></div>
-            <div class="product-note">شحن عبر الحساب</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">240</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="1060 جوهرة أكونت" data-price="480">
-          <div>
-            <div class="product-top"><div class="product-name">1060 جوهرة أكونت</div><span class="pill">كبير</span></div>
-            <div class="product-note">شحن عبر الحساب</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">480</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="2180 جوهرة أكونت" data-price="950">
-          <div>
-            <div class="product-top"><div class="product-name">2180 جوهرة أكونت</div><span class="pill">VIP</span></div>
-            <div class="product-note">شحن عبر الحساب</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">950</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="5600 جوهرة أكونت" data-price="2400">
-          <div>
-            <div class="product-top"><div class="product-name">5600 جوهرة أكونت</div><span class="pill">ضخم</span></div>
-            <div class="product-note">أعلى باقة أكونت</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">2400</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="sub-group" data-category="ff-evo">
-      <div class="sub-head">
-        <h3>فري فاير — باقات الإيفو</h3>
-        <span>3 باقات</span>
-      </div>
-      <div class="grid">
-        <div class="product" data-pkg="إيفو 3 أيام" data-price="35">
-          <div>
-            <div class="product-top"><div class="product-name">إيفو 3 أيام</div><span class="pill">3 أيام</span></div>
-            <div class="product-note">تفعيل سريع</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">35</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="إيفو 7 أيام" data-price="65">
-          <div>
-            <div class="product-top"><div class="product-name">إيفو 7 أيام</div><span class="pill">7 أيام</span></div>
-            <div class="product-note">تفعيل أسبوعي</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">65</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="إيفو 30 يوم" data-price="185">
-          <div>
-            <div class="product-top"><div class="product-name">إيفو 30 يوم</div><span class="pill">30 يوم</span></div>
-            <div class="product-note">تفعيل شهري</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">185</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="sub-group" data-category="ff-levels">
-      <div class="sub-head">
-        <h3>فري فاير — باقات الترقية</h3>
-        <span>6 باقات</span>
-      </div>
-      <div class="grid">
-        <div class="product" data-pkg="ترقية ليفل 6" data-price="35">
-          <div>
-            <div class="product-top"><div class="product-name">ترقية ليفل 6</div><span class="pill">ليفيل 6</span></div>
-            <div class="product-note">باقة ترقية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">35</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="ترقية ليفل 10" data-price="50">
-          <div>
-            <div class="product-top"><div class="product-name">ترقية ليفل 10</div><span class="pill">ليفيل 10</span></div>
-            <div class="product-note">باقة ترقية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">50</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="ترقية ليفل 15" data-price="70">
-          <div>
-            <div class="product-top"><div class="product-name">ترقية ليفل 15</div><span class="pill">ليفيل 15</span></div>
-            <div class="product-note">باقة ترقية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">70</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="ترقية ليفل 20" data-price="85">
-          <div>
-            <div class="product-top"><div class="product-name">ترقية ليفل 20</div><span class="pill">ليفيل 20</span></div>
-            <div class="product-note">باقة ترقية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">85</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="ترقية ليفل 25" data-price="100">
-          <div>
-            <div class="product-top"><div class="product-name">ترقية ليفل 25</div><span class="pill">ليفيل 25</span></div>
-            <div class="product-note">باقة ترقية</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">100</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="ترقية ليفل 30" data-price="125">
-          <div>
-            <div class="product-top"><div class="product-name">ترقية ليفل 30</div><span class="pill">VIP</span></div>
-            <div class="product-note">باقة ترقية كاملة</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">125</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="sub-group" data-category="ff-id">
-      <div class="sub-head">
-        <h3>فري فاير — شحن ID</h3>
-        <span>6 باقات</span>
-      </div>
-      <div class="grid">
-        <div class="product" data-pkg="110 جوهرة ID" data-price="60">
-          <div>
-            <div class="product-top"><div class="product-name">110 جوهرة ID</div><span class="pill">ID</span></div>
-            <div class="product-note">بالـ ID فقط</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">60</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="231 جوهرة ID" data-price="120">
-          <div>
-            <div class="product-top"><div class="product-name">231 جوهرة ID</div><span class="pill">ID</span></div>
-            <div class="product-note">بالـ ID فقط</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">120</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="341 جوهرة ID" data-price="180">
-          <div>
-            <div class="product-top"><div class="product-name">341 جوهرة ID</div><span class="pill">الأكثر طلباً</span></div>
-            <div class="product-note">بالـ ID فقط</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">180</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="572 جوهرة ID" data-price="290">
-          <div>
-            <div class="product-top"><div class="product-name">572 جوهرة ID</div><span class="pill">مميز</span></div>
-            <div class="product-note">بالـ ID فقط</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">290</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="1166 جوهرة ID" data-price="570">
-          <div>
-            <div class="product-top"><div class="product-name">1166 جوهرة ID</div><span class="pill">كبير</span></div>
-            <div class="product-note">بالـ ID فقط</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">570</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-        <div class="product" data-pkg="2398 جوهرة ID" data-price="1140">
-          <div>
-            <div class="product-top"><div class="product-name">2398 جوهرة ID</div><span class="pill">VIP</span></div>
-            <div class="product-note">بالـ ID فقط</div>
-          </div>
-          <div>
-            <div class="price-row"><span class="price">1140</span><span class="currency">ج.م</span></div>
-            <a class="buy" href="#">اطلب عبر واتساب</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="how container">
-    <div class="how-head">
-      <div class="kicker">HOW TO ORDER</div>
-      <h2>طريقة <span>الطلب</span></h2>
-    </div>
-    <div class="how-grid">
-      <div class="how-card"><div class="how-num">1</div><h3>اختار القسم والباقة</h3><p>حدد ببجي أو فري فاير واختر الباقة المناسبة.</p></div>
-      <div class="how-card"><div class="how-num">2</div><h3>اضغط اطلب</h3><p>انقر على زر الطلب للانتقال لقسم التواصل.</p></div>
-      <div class="how-card"><div class="how-num">3</div><h3>أرسل البيانات</h3><p>اكتب الـ ID أو بيانات الحساب المطلوبة.</p></div>
-      <div class="how-card"><div class="how-num">4</div><h3>إتمام الشحن</h3><p>تأكيد الطلب وإتمام شحن باقتك.</p></div>
-    </div>
-  </section>
-
-  <section id="contact" class="contact container">
-    <h2>تواصل مع <span>لـوكـا ستـور</span></h2>
-    <p>للطلب والاستفسار عن الباقات المتاحة، تواصل معنا مباشرة عبر واتساب.</p>
-    <div class="contacts">
-      <a id="wa-link-1" href="https://api.whatsapp.com/send?phone=201208876597&text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%84%D9%88%D9%83%D8%A7%20%D8%B3%D8%AA%D9%88%D8%B1%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D8%B4%D8%AD%D9%86." target="_blank" rel="noopener"><span>💬</span> واتساب الرقم المعتمد</a>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="container footer-inner">
-    <div class="footer-logo">LOKA STORE</div>
-    <div class="footer-links">
-      <a href="#pubg-section">قسم ببجي</a>
-      <a href="#ff-section">قسم فري فاير</a>
-      <a href="#contact">تواصل معنا</a>
-    </div>
-    <p class="footer-text">لـوكـا ستـور | LOKA STORE — جميع الحقوق محفوظة</p>
   </div>
-</footer>
+</section>
 
-<nav class="mobilebar" aria-label="وصول سريع">
-  <a href="#pubg-section"><span>🎮</span>ببجي</a>
-  <a href="#ff-section"><span>🔥</span>فري فاير</a>
-  <a href="#contact"><span>💬</span>واتساب</a>
-</nav>
+<!-- الصفحة 3: الغلاف 2027 -->
+<section id="page-hero" class="page">
+  <div class="container">
+    <div class="hero-card">
+      <div class="kicker" style="color:#ffdce8">A LITTLE STORY · 2027</div>
+      <div class="year">2027</div>
+      <div class="names">يوسف &amp; سيلا</div>
+      <p>كل سنة وأنتِ أحلى حاجة في حياتي، ويا رب 2027 تكون كلها فرحة وراحة بال وإحنا سوا.</p>
+      <button class="btn btn-gold" onclick="goTo(3)">دوسي هنا 🎁</button>
+    </div>
+  </div>
+</section>
+
+<!-- الصفحة 4: العداد -->
+<section id="page-counter" class="page">
+  <div class="container">
+    <div class="kicker">COUNTING TO 2027</div>
+    <h2 class="title">الباقي على سنة 2027</h2>
+    <p class="sub">عدّاد حي بيعد كل ثانية تقرّبنا من السنة الجديدة.</p>
+    <div class="card">
+      <div class="countdown">
+        <div class="unit"><strong id="d">00</strong><span>يوم</span></div>
+        <div class="unit"><strong id="h">00</strong><span>ساعة</span></div>
+        <div class="unit"><strong id="m">00</strong><span>دقيقة</span></div>
+        <div class="unit"><strong id="s">00</strong><span>ثانية</span></div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-outline" onclick="goTo(2)">رجوع</button>
+      <button class="btn" onclick="goTo(4)">التالي ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- الصفحة 5: الوعود -->
+<section id="page-promises" class="page">
+  <div class="container">
+    <div class="kicker">PROMISES</div>
+    <h2 class="title">وعودي ليكي ❤️</h2>
+    <div class="promises">
+      <article class="promise"><b>وعد بالاهتمام</b><p>أوعدك أفضل جنبك وأكون سندك، وأخليكي دايمًا حاسة إن كلامك مهم.</p></article>
+      <article class="promise"><b>وعد بالاحترام</b><p>أسمعك للآخر وأقدّر رأيك ومساحتك في كل الأوقات.</p></article>
+      <article class="promise"><b>وعد بالبساطة</b><p>أفضل على طبيعتي، أفعال صادقة من غير كلام أكبر من الحقيقة.</p></article>
+      <article class="promise"><b>وعد بالدعاء</b><p>يا رب كل سنة جديدة نعيشها سوا تكون أحلى من اللي قبلها.</p></article>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-outline" onclick="goTo(3)">رجوع</button>
+      <button class="btn" onclick="goTo(5)">التالي ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- الصفحة 6: رسائل الهدايا -->
+<section id="page-gifts" class="page">
+  <div class="container">
+    <div class="kicker">LITTLE NOTES</div>
+    <h2 class="title">رسائل صغيرة من قلبي ليكي</h2>
+    <p class="sub">دوسي على كل هدية عشان تتفتحلك الرسالة.</p>
+    <div class="gifts">
+      <div class="gift" onclick="openGift(this)">
+        <div class="gift-icon">🎁</div>
+        <div class="gift-label">افتحي الرسالة الأولى</div>
+        <div class="gift-msg">يمكن مش بعرف أعبّر دايمًا بالكلام، بس وجودك في حياتي هو أكتر حاجة بتخليني مطمّن ومبسوط كل يوم.</div>
+      </div>
+      <div class="gift" onclick="openGift(this)">
+        <div class="gift-icon">🎁</div>
+        <div class="gift-label">افتحي الرسالة الثانية</div>
+        <div class="gift-msg">ضحكتك عندي بالدنيا كلها، وأحلى لحظة في يومي هي اللحظة اللي بشوفك فيها مبسوطة ومرتاحة.</div>
+      </div>
+      <div class="gift" onclick="openGift(this)">
+        <div class="gift-icon">🎁</div>
+        <div class="gift-label">افتحي الرسالة الثالثة</div>
+        <div class="gift-msg">لو الزمن رجع بيا ألف مرة، هختارك إنتِ تاني وتالت من غير لحظة تفكير.</div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-outline" onclick="goTo(4)">رجوع</button>
+      <button class="btn" onclick="goTo(6)">التالي ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- الصفحة 7: أول كلام بينا -->
+<section id="page-chat" class="page">
+  <div class="container">
+    <div class="kicker">FIRST WORDS</div>
+    <h2 class="title">أول كلام بينا</h2>
+    <div class="card">
+      <div class="chat">
+        <div class="bubble youssef">هاي<small>يوسف · السبت 1:47 م</small></div>
+        <div class="bubble sila">هاي<small>سيلا · السبت 1:47 م</small></div>
+        <div class="bubble sila">عاملة إيه<small>سيلا · السبت 1:47 م</small></div>
+        <div class="bubble youssef">الحمد لله، وأنت عامل إيه؟<small>يوسف · السبت 1:48 م</small></div>
+        <div class="bubble sila">دائمًا يا رب ❤️<small>سيلا · السبت 1:48 م</small></div>
+        <div class="bubble youssef">يا رب دائمًا<small>يوسف · السبت 1:50 م</small></div>
+      </div>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-outline" onclick="goTo(5)">رجوع</button>
+      <button class="btn" onclick="goTo(7)">التالي ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- الصفحة 8: الصور -->
+<section id="page-photos" class="page">
+  <div class="container">
+    <div class="kicker">OUR PHOTOS</div>
+    <h2 class="title">ألبوم الذكريات</h2>
+    <p class="sub">اختاري صور من جهازك وهتتحفظ في المتصفح وتظهر هنا فوراً.</p>
+    <div id="gallery" class="gallery"></div>
+    <label class="pick">＋ اختاري صور من جهازك<input type="file" accept="image/*" multiple onchange="addPhotos(this)"></label>
+    <div class="nav-row">
+      <button class="btn btn-outline" onclick="goTo(6)">رجوع</button>
+      <button class="btn" onclick="goTo(8)">التالي ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- الصفحة 9: الفيديوهات -->
+<section id="page-videos" class="page">
+  <div class="container">
+    <div class="kicker">LITTLE MOVIES</div>
+    <h2 class="title">لحظات بالفيديو</h2>
+    <p class="sub">دوسي على أي فيديو عشان يفتح بشاشة كاملة وصوت واضح.</p>
+    <div id="videoGrid" class="video-grid"></div>
+    <label class="pick">＋ أضيفي أو بدّلي فيديوهات من جهازك<input type="file" accept="video/*" multiple onchange="addVideos(this)"></label>
+    <div class="nav-row">
+      <button class="btn btn-outline" onclick="goTo(7)">رجوع</button>
+      <button class="btn" onclick="goTo(9)">التالي ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- الصفحة 10: الرسالة النهائية -->
+<section id="page-letter" class="page">
+  <div class="container">
+    <div class="kicker">FROM YOUSSEF</div>
+    <h2 class="title">لأجمل واحدة في حياتي</h2>
+    <div class="card">
+      <div class="letter">يا سيلا،
+
+يمكن الكلام عمره ما هيكفي يوصف قد إيه وجودك مخلّي الدنيا ليها طعم تاني.
+
+فرحان ومبسوط أوي إني داخل السنة الجديدة 2027 بأحلى وأجمل وأحنّ واحدة عرفتها، يا رب تفضلي معايا دايمًا ومنورة أيامي، وتفضل ضحكتك مالية حياتي.
+
+وكل سنة وإحنا سوا وأقرب لبعض أكتر وأكتر.</div>
+      <div class="signature">يوسف ♡ سيلا</div>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-outline" onclick="goTo(8)">رجوع</button>
+      <button class="btn" onclick="goTo(0)">من البداية ↺</button>
+    </div>
+  </div>
+</section>
+
+<!-- مشغل الفيديو المنبثق -->
+<div id="videoModal" class="modal" onclick="if(event.target===this)closeVideo()">
+  <video id="modalVideo" controls playsinline></video>
+  <button class="modal-close" onclick="closeVideo()">إغلاق الفيديو ✕</button>
+</div>
+
+<!-- شريط سفلي هادي -->
+<div class="bottom-bar">
+  <button id="soundToggle" class="sound-btn" aria-label="الموسيقى" onclick="toggleSound()">♪</button>
+  <div class="page-dots" id="pageIndicator">1 / 10</div>
+</div>
 
 <script>
-(function () {
-  document.querySelectorAll('.sub-tabs').forEach((tabBar) => {
-    const zoneSection = tabBar.closest('.game-zone');
-    const groups = zoneSection.querySelectorAll('.sub-group');
-    const buttons = tabBar.querySelectorAll('.tab-btn');
+const pages = [...document.querySelectorAll('.page')];
+let currentPage = 0;
 
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        buttons.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
+function goTo(index){
+  pages[currentPage].classList.remove('active');
+  currentPage = index;
+  pages[currentPage].classList.add('active');
+  document.getElementById('pageIndicator').textContent = `${currentPage + 1} / ${pages.length}`;
+  window.scrollTo({top:0, behavior:'instant'});
+  if(index >= 2 && !soundOn) setSound(true);
+}
 
-        const filter = btn.dataset.filter;
-        groups.forEach((group) => {
-          group.hidden = filter !== 'all' && group.dataset.category !== filter;
-        });
-      });
-    });
+// تأثير الكتابة في شريط البحث (الصفحة 1)
+const phrase = 'أجمل حاجة دخلت بيها 2027';
+const typedEl = document.getElementById('typed');
+const foundBtn = document.getElementById('foundBtn');
+let charIdx = 0;
+function typeLoop(){
+  if(charIdx <= phrase.length){
+    typedEl.textContent = phrase.slice(0, charIdx);
+    charIdx++;
+    setTimeout(typeLoop, 95);
+  } else {
+    foundBtn.classList.add('show');
+  }
+}
+typeLoop();
+
+// الموسيقى
+const audio = document.getElementById('bgMusic');
+const soundBtn = document.getElementById('soundToggle');
+let soundOn = false;
+function setSound(on){
+  soundOn = on;
+  if(on){
+    audio.play().then(()=>{ soundBtn.textContent = '♫'; }).catch(()=>{ soundOn = false; soundBtn.textContent = '♪'; });
+  } else {
+    audio.pause();
+    soundBtn.textContent = '♪';
+  }
+}
+function toggleSound(){ setSound(!soundOn); }
+
+// العداد التنازلي
+function updateCountdown(){
+  const target = new Date('2027-01-01T00:00:00').getTime();
+  const diff = Math.max(0, target - Date.now());
+  const pad = n => String(n).padStart(2,'0');
+  document.getElementById('d').textContent = pad(Math.floor(diff / 86400000));
+  document.getElementById('h').textContent = pad(Math.floor((diff / 3600000) % 24));
+  document.getElementById('m').textContent = pad(Math.floor((diff / 60000) % 60));
+  document.getElementById('s').textContent = pad(Math.floor((diff / 1000) % 60));
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// فتح الهدايا
+function openGift(el){ el.classList.add('open'); }
+
+// الصور (حفظ محلي)
+const PHOTO_KEY = 'youssef_sila_photos_v2';
+function renderPhotos(list){
+  const g = document.getElementById('gallery');
+  g.innerHTML = '';
+  list.forEach(src=>{
+    const fig = document.createElement('figure');
+    fig.className = 'photo';
+    fig.innerHTML = `<img src="${src}" alt="ذكرى"><figcaption>ذكرى حلوة ♡</figcaption>`;
+    g.appendChild(fig);
   });
-
-  const phone = '201208876597';
-
-  document.querySelectorAll('.product .buy').forEach((btn) => {
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      const card = btn.closest('.product');
-      const pkg = card?.dataset.pkg || '';
-      const price = card?.dataset.price || '';
-      if (!pkg || !price) return;
-
-      const msgText = `مرحباً لوكا ستور، أريد طلب باقة: ${pkg} (${price} ج.م)`;
-      const encoded = encodeURIComponent(msgText);
-      const chatUrl = `https://api.whatsapp.com/send?phone=${phone}&text=${encoded}`;
-
-      window.open(chatUrl, '_blank', 'noopener,noreferrer');
-    });
+}
+function addPhotos(input){
+  const files = [...(input.files || [])].filter(f=>f.type.startsWith('image/'));
+  if(!files.length) return;
+  Promise.all(files.map(file=>new Promise(res=>{
+    const r = new FileReader();
+    r.onload = ()=>{
+      const img = new Image();
+      img.onload = ()=>{
+        const c = document.createElement('canvas');
+        const scale = Math.min(1, 800 / img.width);
+        c.width = img.width * scale; c.height = img.height * scale;
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        res(c.toDataURL('image/jpeg', .76));
+      };
+      img.src = r.result;
+    };
+    r.readAsDataURL(file);
+  }))).then(newImgs=>{
+    let prev = [];
+    try{ prev = JSON.parse(localStorage.getItem(PHOTO_KEY) || '[]'); }catch(_){}
+    const merged = [...prev, ...newImgs].slice(-12);
+    try{ localStorage.setItem(PHOTO_KEY, JSON.stringify(merged)); }catch(_){}
+    renderPhotos(merged);
   });
-})();
+}
+try{
+  const saved = JSON.parse(localStorage.getItem(PHOTO_KEY) || '[]');
+  if(saved.length) renderPhotos(saved);
+}catch(_){}
+
+// الفيديوهات (تشغيل في Lightbox + دعم ملفات محلية أو من الجهاز)
+const defaultVideos = [
+  { src: 'snaptik_7640966467575434503_v3.mp4', title: 'تفصيلة من الحكاية ♡' },
+  { src: 'snaptik_7671051436720999687_v3.mp4', title: 'ذكرى تفضل في البال' },
+  { src: 'snaptik_7718064050868915463_v3.mp4', title: 'ولسه في حكايات كتير' }
+];
+let videos = [...defaultVideos];
+
+function renderVideos(){
+  const grid = document.getElementById('videoGrid');
+  grid.innerHTML = '';
+  videos.forEach((v, i)=>{
+    const card = document.createElement('div');
+    card.className = 'video-card';
+    card.innerHTML = `
+      <div class="video-preview" onclick="openVideo('${v.src}')">
+        <video src="${v.src}#t=0.5" preload="metadata" muted playsinline onerror="this.style.display='none'"></video>
+        <div class="play-overlay">▶</div>
+      </div>
+      <p>${v.title}</p>
+      <div class="video-status">اضغطي للتشغيل بملء الشاشة</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+renderVideos();
+
+function addVideos(input){
+  const files = [...(input.files || [])].filter(f=>f.type.startsWith('video/'));
+  if(!files.length) return;
+  files.forEach((file, idx)=>{
+    const url = URL.createObjectURL(file);
+    videos.unshift({ src: url, title: `فيديو ${videos.length + 1} ♡` });
+  });
+  renderVideos();
+}
+
+function openVideo(src){
+  if(soundOn) audio.pause();
+  const modal = document.getElementById('videoModal');
+  const mv = document.getElementById('modalVideo');
+  mv.src = src;
+  modal.classList.add('open');
+  mv.play().catch(()=>{});
+}
+function closeVideo(){
+  const modal = document.getElementById('videoModal');
+  const mv = document.getElementById('modalVideo');
+  mv.pause();
+  mv.src = '';
+  modal.classList.remove('open');
+  if(soundOn) audio.play().catch(()=>{});
+}
+
+// بتلات خفيفة
+const petalsBox = document.getElementById('petals');
+for(let i=0;i<12;i++){
+  const p = document.createElement('span');
+  p.className = 'petal';
+  p.textContent = i % 3 === 0 ? '♡' : '❀';
+  p.style.left = (Math.random()*100)+'%';
+  p.style.animationDuration = (9 + Math.random()*7)+'s';
+  p.style.animationDelay = (-Math.random()*10)+'s';
+  p.style.fontSize = (14 + Math.random()*9)+'px';
+  petalsBox.appendChild(p);
+}
 </script>
 </body>
-  </html>
+</html>
