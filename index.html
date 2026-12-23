@@ -134,7 +134,6 @@ body::before{
 .gift.open .gift-icon,.gift.open .gift-label{display:none}
 .gift.open .gift-msg{display:block;animation:fadeIn .4s ease}
 
-/* الصور بنفس أسلوب كروت الفيديو */
 .photo-grid{display:grid;gap:14px;margin-bottom:14px}
 .photo-card{
   background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;
@@ -377,7 +376,6 @@ body::before{
   </div>
 </section>
 
-<!-- مشغل منبثق للفيديو والصور -->
 <div id="mediaModal" class="modal" onclick="if(event.target===this)closeMedia()">
   <video id="modalVideo" controls playsinline style="display:none"></video>
   <img id="modalImage" alt="ذكرى" style="display:none">
@@ -446,10 +444,10 @@ setInterval(updateCountdown, 1000);
 
 function openGift(el){ el.classList.add('open'); }
 
-// الصور الثابتة من المجلد (زي الفيديوهات)
 const defaultPhotos = [
-  { src: 'photo1.jpg', title: 'ذكرى حلوة ♡' },
-  { src: 'photo2.jpg', title: 'تفصيلة من الحكاية ♡' }
+  { src: '1000027408.jpg', title: 'ذكرى حلوة ♡' },
+  { src: '1000027409.jpg', title: 'تفصيلة من الحكاية ♡' },
+  { src: '1000027412.jpg', title: 'لحظة تفضل في البال ♡' }
 ];
 function renderPhotos(){
   const grid = document.getElementById('photoGrid');
@@ -469,7 +467,6 @@ function renderPhotos(){
 }
 renderPhotos();
 
-// الفيديوهات الثابتة من المجلد
 const defaultVideos = [
   { src: 'snaptik_7640966467575434503_v3.mp4', title: 'تفصيلة من الحكاية ♡' },
   { src: 'snaptik_7671051436720999687_v3.mp4', title: 'ذكرى تفضل في البال' },
