@@ -134,17 +134,20 @@ body::before{
 .gift.open .gift-icon,.gift.open .gift-label{display:none}
 .gift.open .gift-msg{display:block;animation:fadeIn .4s ease}
 
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
-.photo{background:#fff;border:1px solid var(--line);padding:8px;border-radius:18px;margin:0;box-shadow:0 8px 20px rgba(136,72,100,.1)}
-.photo img{width:100%;height:175px;object-fit:cover;border-radius:12px;display:block}
-.photo figcaption{text-align:center;font-family:'Aref Ruqaa',serif;font-size:18px;padding:5px 2px 1px;color:var(--deep)}
-
-.pick{
-  display:flex;align-items:center;justify-content:center;gap:8px;
-  border:1.5px dashed #d89cb4;background:rgba(255,255,255,.85);
-  border-radius:16px;padding:13px;color:var(--deep);font-weight:700;font-size:14px;cursor:pointer;
+/* الصور بنفس أسلوب كروت الفيديو */
+.photo-grid{display:grid;gap:14px;margin-bottom:14px}
+.photo-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;
+  box-shadow:0 10px 24px rgba(136,72,100,.1);text-align:center;
 }
-.pick input{display:none}
+.photo-frame{
+  position:relative;border-radius:14px;overflow:hidden;
+  background:linear-gradient(145deg,#3e2030,#703953);
+  aspect-ratio:16/10;cursor:pointer;
+}
+.photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-card p{font-family:'Aref Ruqaa',serif;font-size:21px;color:var(--deep);margin:10px 0 3px}
+.photo-status{font-size:12px;color:var(--muted)}
 
 .video-grid{display:grid;gap:14px;margin-bottom:14px}
 .video-card{
@@ -174,7 +177,7 @@ body::before{
   align-items:center;justify-content:center;padding:16px;flex-direction:column;gap:14px;
 }
 .modal.open{display:flex}
-.modal video{width:min(640px,100%);max-height:75svh;border-radius:16px;background:#000}
+.modal video,.modal img{width:min(640px,100%);max-height:75svh;border-radius:16px;background:#000;object-fit:contain}
 .modal-close{
   border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
   color:#fff;border-radius:999px;padding:9px 24px;font-family:inherit;font-size:14px;cursor:pointer;
@@ -331,9 +334,8 @@ body::before{
   <div class="container">
     <div class="kicker">OUR PHOTOS</div>
     <h2 class="title">ألبوم الذكريات</h2>
-    <p class="sub">اختاري صور من جهازك وهتتحفظ في المتصفح وتظهر هنا فوراً.</p>
-    <div id="gallery" class="gallery"></div>
-    <label class="pick">＋ اختاري صور من جهازك<input type="file" accept="image/*" multiple onchange="addPhotos(this)"></label>
+    <p class="sub">دوسي على أي صورة عشان تفتح بملء الشاشة.</p>
+    <div id="photoGrid" class="photo-grid"></div>
     <div class="nav-row">
       <button class="btn btn-outline" onclick="goTo(6)">رجوع</button>
       <button class="btn" onclick="goTo(8)">التالي ←</button>
@@ -347,7 +349,6 @@ body::before{
     <h2 class="title">لحظات بالفيديو</h2>
     <p class="sub">دوسي على أي فيديو عشان يفتح بشاشة كاملة وصوت واضح.</p>
     <div id="videoGrid" class="video-grid"></div>
-    <label class="pick">＋ أضيفي أو بدّلي فيديوهات من جهازك<input type="file" accept="video/*" multiple onchange="addVideos(this)"></label>
     <div class="nav-row">
       <button class="btn btn-outline" onclick="goTo(7)">رجوع</button>
       <button class="btn" onclick="goTo(9)">التالي ←</button>
@@ -376,25 +377,28 @@ body::before{
   </div>
 </section>
 
-<div id="videoModal" class="modal" onclick="if(event.target===this)closeVideo()">
-  <video id="modalVideo" controls playsinline></video>
-  <button class="modal-close" onclick="closeVideo()">إغلاق الفيديو ✕</button>
+<!-- مشغل منبثق للفيديو والصور -->
+<div id="mediaModal" class="modal" onclick="if(event.target===this)closeMedia()">
+  <video id="modalVideo" controls playsinline style="display:none"></video>
+  <img id="modalImage" alt="ذكرى" style="display:none">
+  <button class="modal-close" onclick="closeMedia()">إغلاق ✕</button>
 </div>
 
 <div class="bottom-bar">
   <button id="soundToggle" class="sound-btn" aria-label="الموسيقى" onclick="toggleSound()">♪</button>
-  <div class="page-dots" id="pageIndicator">1 / 10</div>
+  <div class="page-dots" id="pageIndicator">1 / 10 · البداية</div>
 </div>
 
 <script>
 const pages = [...document.querySelectorAll('.page')];
+const pageNames = ['البداية','ترحيب','2027','العداد','الوعود','الهدايا','أول كلام','الصور','الفيديو','الرسالة'];
 let currentPage = 0;
 
 function goTo(index){
   pages[currentPage].classList.remove('active');
   currentPage = index;
   pages[currentPage].classList.add('active');
-  document.getElementById('pageIndicator').textContent = `${currentPage + 1} / ${pages.length}`;
+  document.getElementById('pageIndicator').textContent = `${currentPage + 1} / ${pages.length} · ${pageNames[currentPage] || ''}`;
   window.scrollTo({top:0, behavior:'instant'});
   if(index >= 2 && !soundOn) setSound(true);
 }
@@ -442,66 +446,39 @@ setInterval(updateCountdown, 1000);
 
 function openGift(el){ el.classList.add('open'); }
 
-const PHOTO_KEY = 'youssef_sila_photos_v2';
+// الصور الثابتة من المجلد (زي الفيديوهات)
 const defaultPhotos = [
-  { src: 'photo1.jpg', caption: 'ذكرى حلوة ♡' },
-  { src: 'photo2.jpg', caption: 'تفصيلة من الحكاية ♡' }
+  { src: 'photo1.jpg', title: 'ذكرى حلوة ♡' },
+  { src: 'photo2.jpg', title: 'تفصيلة من الحكاية ♡' }
 ];
-function renderPhotos(list){
-  const g = document.getElementById('gallery');
-  g.innerHTML = '';
-  list.forEach(item=>{
-    const src = typeof item === 'string' ? item : item.src;
-    const caption = typeof item === 'string' ? 'ذكرى حلوة ♡' : (item.caption || 'ذكرى حلوة ♡');
-    const fig = document.createElement('figure');
-    fig.className = 'photo';
-    fig.innerHTML = `<img src="${src}" alt="ذكرى" onerror="this.closest('figure').style.display='none'"><figcaption>${caption}</figcaption>`;
-    g.appendChild(fig);
+function renderPhotos(){
+  const grid = document.getElementById('photoGrid');
+  grid.innerHTML = '';
+  defaultPhotos.forEach((p)=>{
+    const card = document.createElement('div');
+    card.className = 'photo-card';
+    card.innerHTML = `
+      <div class="photo-frame" onclick="openPhoto('${p.src}')">
+        <img src="${p.src}" alt="${p.title}">
+      </div>
+      <p>${p.title}</p>
+      <div class="photo-status">اضغطي للتكبير</div>
+    `;
+    grid.appendChild(card);
   });
 }
-function addPhotos(input){
-  const files = [...(input.files || [])].filter(f=>f.type.startsWith('image/'));
-  if(!files.length) return;
-  Promise.all(files.map(file=>new Promise(res=>{
-    const r = new FileReader();
-    r.onload = ()=>{
-      const img = new Image();
-      img.onload = ()=>{
-        const c = document.createElement('canvas');
-        const scale = Math.min(1, 800 / img.width);
-        c.width = img.width * scale; c.height = img.height * scale;
-        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
-        res(c.toDataURL('image/jpeg', .76));
-      };
-      img.src = r.result;
-    };
-    r.readAsDataURL(file);
-  }))).then(newImgs=>{
-    let prev = [];
-    try{ prev = JSON.parse(localStorage.getItem(PHOTO_KEY) || '[]'); }catch(_){}
-    const merged = [...prev, ...newImgs].slice(-12);
-    try{ localStorage.setItem(PHOTO_KEY, JSON.stringify(merged)); }catch(_){}
-    renderPhotos([...defaultPhotos, ...merged]);
-  });
-}
-try{
-  const saved = JSON.parse(localStorage.getItem(PHOTO_KEY) || '[]');
-  renderPhotos([...defaultPhotos, ...saved]);
-}catch(_){
-  renderPhotos(defaultPhotos);
-}
+renderPhotos();
 
+// الفيديوهات الثابتة من المجلد
 const defaultVideos = [
   { src: 'snaptik_7640966467575434503_v3.mp4', title: 'تفصيلة من الحكاية ♡' },
   { src: 'snaptik_7671051436720999687_v3.mp4', title: 'ذكرى تفضل في البال' },
   { src: 'snaptik_7718064050868915463_v3.mp4', title: 'ولسه في حكايات كتير' }
 ];
-let videos = [...defaultVideos];
-
 function renderVideos(){
   const grid = document.getElementById('videoGrid');
   grid.innerHTML = '';
-  videos.forEach((v)=>{
+  defaultVideos.forEach((v)=>{
     const card = document.createElement('div');
     card.className = 'video-card';
     card.innerHTML = `
@@ -517,29 +494,31 @@ function renderVideos(){
 }
 renderVideos();
 
-function addVideos(input){
-  const files = [...(input.files || [])].filter(f=>f.type.startsWith('video/'));
-  if(!files.length) return;
-  files.forEach((file)=>{
-    const url = URL.createObjectURL(file);
-    videos.unshift({ src: url, title: `فيديو ${videos.length + 1} ♡` });
-  });
-  renderVideos();
-}
+const modal = document.getElementById('mediaModal');
+const mv = document.getElementById('modalVideo');
+const mi = document.getElementById('modalImage');
 
 function openVideo(src){
   if(soundOn) audio.pause();
-  const modal = document.getElementById('videoModal');
-  const mv = document.getElementById('modalVideo');
+  mi.style.display = 'none';
+  mi.src = '';
+  mv.style.display = 'block';
   mv.src = src;
   modal.classList.add('open');
   mv.play().catch(()=>{});
 }
-function closeVideo(){
-  const modal = document.getElementById('videoModal');
-  const mv = document.getElementById('modalVideo');
+function openPhoto(src){
+  mv.pause();
+  mv.style.display = 'none';
+  mv.src = '';
+  mi.style.display = 'block';
+  mi.src = src;
+  modal.classList.add('open');
+}
+function closeMedia(){
   mv.pause();
   mv.src = '';
+  mi.src = '';
   modal.classList.remove('open');
   if(soundOn) audio.play().catch(()=>{});
 }
